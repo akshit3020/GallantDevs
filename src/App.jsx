@@ -7,6 +7,7 @@ import Team from './components/Team'
 import Reviews from './components/Review'
 import Footer from './components/Footer'
 import About from './components/About'
+import Services from './components/Services'
 
 const App = () => {
   return (
@@ -40,7 +41,8 @@ const App = () => {
     <About />
     <Reviews />
     </div>
-    <main className='relative max-w-7xl mx-auto min-h-screen'>
+    <main className='relative max-w-7xl mx-auto'>
+      <Services />
     </main>
     <Footer />
 
