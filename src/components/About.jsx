@@ -1,6 +1,7 @@
 import { useEffect, useRef } from "react";
 import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
+import logo from "../../public/logo.png"
 
 gsap.registerPlugin(ScrollTrigger);
 
@@ -56,7 +57,7 @@ export default function About() {
             className="w-56 md:w-72 "
           >
             <img
-              src="/logo.png"
+              src={logo}
               alt="logo"
               className="w-full h-full object-cover"
             />

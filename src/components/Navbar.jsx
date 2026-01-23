@@ -1,5 +1,6 @@
 import { useState } from "react";
 import { FiMenu, FiX, FiChevronDown } from "react-icons/fi";
+import logo from "../../public/logo.png"
 
 export default function Navbar() {
   const [open, setOpen] = useState(false);
@@ -12,7 +13,7 @@ export default function Navbar() {
         {/* Logo */}
         <div className="flex items-center gap-2 group cursor-pointer">
           <img
-            src="/logo.png"
+            src={logo}
             alt=""
             className="
               w-10

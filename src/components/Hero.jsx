@@ -1,4 +1,5 @@
 import { useState } from "react";
+import Mingle from "../../public/Mingle.mp4"
 export default function Hero() {
   const [expanded, setExpanded] = useState(false);
 
@@ -11,7 +12,7 @@ export default function Hero() {
           muted
           playsInline
           className="rounded-l-lg h-full"
-          src="/Mingle.mp4"
+          src={Mingle}
         />
       </div>
       <div className="z-10 h-[calc(100%-25rem)] px-6 flex justify-between items-en max-md:flex-col justify-items-start">
